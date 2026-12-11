@@ -1,5 +1,5 @@
 environment: prod
-replicas: {stable: 2, canary: 2}
+replicas: {stable: 2, canary: 4}
 versions: {stable: v1, canary: v2}
 resources:
   requests: {cpu: 100m, memory: 96Mi}
